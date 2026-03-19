@@ -1,0 +1,47 @@
+* {
+border-radius: 10px;
+}
+h1{
+    text-align: center;
+color: black;
+}
+
+.cartao{
+    background-color: white;
+    border: 10px solid black;
+margin-bottom: 10px;
+margin: 10px;
+padding: 10px;
+}
+
+#carro {
+background-color: black;
+border: 10px solid rgb(255, 255, 255);
+margin-bottom: 10px;
+margin: 10px;
+padding: 10px;
+}
+
+strong{
+    color: yellow;
+}
+
+button{
+    color: black;
+background-color: yellow;
+border: 10px;
+padding: 10px;
+}
+
+#bicicleta{
+    background-color: black;
+    border: 10px solid rgb(255, 255, 255);
+margin-bottom: 10px;
+margin: 10px;
+padding: 10px;
+}
+*{
+    color: white;
+}
+
+
